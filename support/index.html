@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support &amp; FAQ — WristRecorder</title>
+  <meta name="description" content="Help, setup instructions, troubleshooting, and contact details for WristRecorder on iPhone and Apple Watch.">
+  <link rel="icon" href="../icon.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="../">
+        <img src="../icon.png" alt="WristRecorder app icon">
+        <span data-lang="en">WristRecorder</span>
+        <span data-lang="zh">腕录 WristRecorder</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="../">
+          <span data-lang="en">Overview</span>
+          <span data-lang="zh">产品概览</span>
+        </a>
+        <a class="nav-link active" href="./">
+          <span data-lang="en">Support</span>
+          <span data-lang="zh">技术支持</span>
+        </a>
+        <a class="nav-link" href="../privacy/">
+          <span data-lang="en">Privacy</span>
+          <span data-lang="zh">隐私政策</span>
+        </a>
+        <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">中文</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="eyebrow">
+        <span data-lang="en">Support &amp; Troubleshooting</span>
+        <span data-lang="zh">技术支持与常见问题</span>
+      </div>
+      <h1>
+        <span data-lang="en">How can we help?</span>
+        <span data-lang="zh">需要帮助？这里有快速解答。</span>
+      </h1>
+      <p class="lead" data-lang="en">
+        Quick setup guides and answers for WristRecorder on iPhone (iOS 17+) and Apple Watch (watchOS 10+).
+      </p>
+      <p class="lead" data-lang="zh">
+        适用于 iPhone（iOS 17 及以上）与 Apple Watch（watchOS 10 及以上）的腕录使用指南与排查说明。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>
+        <span data-lang="en">Frequently Asked Questions</span>
+        <span data-lang="zh">常见问题</span>
+      </h2>
+
+      <details class="faq" open>
+        <summary>
+          <span data-lang="en">How do Apple Watch recordings transfer to my iPhone?</span>
+          <span data-lang="zh">Apple Watch 的录音如何同步到 iPhone？</span>
+        </summary>
+        <div class="answer">
+          <p data-lang="en">When you finish a segment or stop recording on Apple Watch, WristRecorder queues the audio file via Apple's WatchConnectivity background transfer. Keep Bluetooth enabled on both devices—your iPhone receives the segment automatically, transcribes it on-device, and sends back a confirmation receipt before the Watch clears its temporary copy.</p>
+          <p data-lang="zh">手表完成分段或结束录音后，会通过苹果 WatchConnectivity 后台队列自动回传至已配对的 iPhone。保持双端蓝牙开启即可；iPhone 完成落盘后会向手表发回确认回执，手表收到回执前不会删除本地临时音频。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>
+          <span data-lang="en">Why do I need to long-press to stop on Apple Watch?</span>
+          <span data-lang="zh">为什么手表上需要长按 1 秒才能停止录音？</span>
+        </summary>
+        <div class="answer">
+          <p data-lang="en">Accidental taps from sleeves or movement can cut off important recordings. Long-press-to-stop (1 second) prevents accidental stops by default. You can switch to single-tap stop anytime inside the Watch app's <code>…</code> menu.</p>
+          <p data-lang="zh">为了防止袖口或日常抬手误触导致录音中断，手表默认开启「长按 1 秒停止」。你可以在手表 App 的 <code>…</code> 设置菜单中随时改为单击停止。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>
+          <span data-lang="en">Where are my Markdown transcripts and audio files stored?</span>
+          <span data-lang="zh">我的 Markdown 转写和原始音频存在哪里？</span>
+        </summary>
+        <div class="answer">
+          <p data-lang="en">Open the Apple <strong>Files</strong> app and go to <code>iCloud Drive → WristRecorder → VoiceContext</code> (or <code>On My iPhone → WristRecorder → VoiceContext</code> if iCloud Drive is turned off). Original audio files stay locally on iPhone by default; you can optionally enable iCloud Audio Sync in Settings (saved in <code>WristRecorder/Audio</code>).</p>
+          <p data-lang="zh">打开系统自带的<strong>「文件」</strong> App，前往 <code>iCloud 云盘 → 腕录（WristRecorder）→ VoiceContext</code>（若未开启 iCloud 云盘则在「我的 iPhone」下）。原始音频默认仅存 iPhone 本机，也可在设置中手动开启同步至个人 iCloud 的 <code>Audio</code> 目录。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>
+          <span data-lang="en">How do I change transcription language or improve accuracy?</span>
+          <span data-lang="zh">如何切换转写语言或提升专业词识别准确率？</span>
+        </summary>
+        <div class="answer">
+          <p data-lang="en">Open <strong>Settings → Language, Vocabulary &amp; Transcription</strong>. You can choose from 9 offline languages (English, Simplified/Traditional Mandarin, Cantonese, Japanese, Korean, Spanish, French, German) and add custom hotwords or presets for names, acronyms, and technical terms. On iOS 26+, the offline language model downloads automatically via Apple's system asset manager.</p>
+          <p data-lang="zh">进入<strong>「设置 → 语言、热词与转写」</strong>，即可在 9 种离线语言中切换，并添加人名、缩写与行业术语等自定义热词。iOS 26 及以上系统会自动经由苹果系统组件下载离线识别语言包。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>
+          <span data-lang="en">Why don't I see the on-device Apple Intelligence button?</span>
+          <span data-lang="zh">为什么我没有看到端侧 Apple Intelligence 入口？</span>
+        </summary>
+        <div class="answer">
+          <p data-lang="en">On-device AI summaries, daily reviews, and Q&amp;A use Apple's local <code>FoundationModels</code> framework, which requires iOS 26 or later on an Apple Intelligence-compatible iPhone with Apple Intelligence enabled in iOS Settings. On unsupported devices, WristRecorder hides the AI entry automatically so the interface stays clean, while full recording, transcription, and Share Sheet export remain completely available.</p>
+          <p data-lang="zh">端侧 AI 纪要、每日回顾与问答依赖苹果本机 <code>FoundationModels</code> 框架，需在 iOS 26 及以上且支持并已开启 Apple Intelligence 的 iPhone 上使用。不支持的机型会自动隐藏该入口以保持界面简洁，录音、离线转写与打包分享等核心功能完全不受影响。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>
+          <span data-lang="en">Is Apple Health or Location required?</span>
+          <span data-lang="zh">必须开启 Apple 健康或定位权限吗？</span>
+        </summary>
+        <div class="answer">
+          <p data-lang="en">No. Both features are completely optional and disabled by default. You can use WristRecorder purely as a private voice recorder and offline transcriber without granting Apple Health or Location access.</p>
+          <p data-lang="zh">完全不需要。两项功能均默认关闭且纯属可选，不授予 Apple 健康或定位权限也能完整使用录音、离线转写、时间轴与分享功能。</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>
+          <span data-lang="en">How do I export multiple recordings or share audio to another app?</span>
+          <span data-lang="zh">如何批量导出或合并原声分享给其他 App？</span>
+        </summary>
+        <div class="answer">
+          <p data-lang="en">Tap <strong>Share</strong> at the top of the timeline to enter multi-select mode. Select individual sessions, pick a whole day, or filter by time range, then export merged <code>.m4a</code> audio or transcripts directly via the native iOS Share Sheet.</p>
+          <p data-lang="zh">点击时间轴顶部的<strong>「打包分享」</strong>进入批量模式，可勾选多场录音、按天全选或按时间段筛选，一键合并 <code>.m4a</code> 原声或文字并通过 iOS 原生分享面板发往任意外部 App。</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>
+        <span data-lang="en">Contact Support</span>
+        <span data-lang="zh">联系技术支持</span>
+      </h2>
+      <div data-lang="en">
+        <p>Still running into an issue or have a feature suggestion? Reach out by email and we will respond as soon as possible.</p>
+        <p><strong>Email:</strong> <a href="mailto:17773291817@163.com">17773291817@163.com</a></p>
+        <div class="callout">
+          <strong>Tip for faster troubleshooting:</strong> In the app, go to <strong>Settings → Export Diagnostics</strong> to generate a privacy-safe diagnostic report (contains only device/OS info and error codes—never your transcripts or audio) and attach it to your email.
+        </div>
+      </div>
+      <div data-lang="zh">
+        <p>如果仍遇到问题或有功能建议，欢迎发送邮件联系，我们会尽快回复。</p>
+        <p><strong>联系邮箱：</strong><a href="mailto:17773291817@163.com">17773291817@163.com</a></p>
+        <div class="callout">
+          <strong>加速排查小贴士：</strong>可在应用内打开<strong>「设置 → 导出诊断日志」</strong>，生成的报告仅包含设备/系统信息与错误码（绝不含任何录音或转写正文），随邮件附上即可更快定位问题。
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2026 Qing Zhao · WristRecorder</div>
+      <div>
+        <a href="../">
+          <span data-lang="en">Overview</span>
+          <span data-lang="zh">产品概览</span>
+        </a>
+        &nbsp;·&nbsp;
+        <a href="../privacy/">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="zh">隐私政策</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("langToggle");
+      var root = document.documentElement;
+      function applyLang(lang) {
+        var isZh = lang === "zh";
+        root.classList.toggle("lang-zh", isZh);
+        root.lang = isZh ? "zh-Hans" : "en";
+        btn.textContent = isZh ? "English" : "中文";
+      }
+      var params = new URLSearchParams(window.location.search);
+      if (params.get("lang") === "zh") applyLang("zh");
+      btn.addEventListener("click", function () {
+        applyLang(root.classList.contains("lang-zh") ? "en" : "zh");
+      });
+    })();
+  </script>
+</body>
+</html>

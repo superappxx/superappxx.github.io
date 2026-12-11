@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WristRecorder — Private Offline Voice Notes for Apple Watch &amp; iPhone</title>
+  <meta name="description" content="Battery-smart Apple Watch and iPhone voice recorder with private on-device transcription, Apple Intelligence summaries, and Markdown export in your personal iCloud Drive.">
+  <link rel="icon" href="./icon.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="./">
+        <img src="./icon.png" alt="WristRecorder app icon">
+        <span data-lang="en">WristRecorder</span>
+        <span data-lang="zh">腕录 WristRecorder</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link active" href="./">
+          <span data-lang="en">Overview</span>
+          <span data-lang="zh">产品概览</span>
+        </a>
+        <a class="nav-link" href="./support/">
+          <span data-lang="en">Support</span>
+          <span data-lang="zh">技术支持</span>
+        </a>
+        <a class="nav-link" href="./privacy/">
+          <span data-lang="en">Privacy</span>
+          <span data-lang="zh">隐私政策</span>
+        </a>
+        <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">中文</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-top">
+        <img class="hero-icon" src="./icon.png" alt="WristRecorder icon">
+        <div>
+          <div class="eyebrow">
+            <span data-lang="en">Apple Watch + iPhone · Local-First</span>
+            <span data-lang="zh">Apple Watch + iPhone · 本地优先</span>
+          </div>
+          <h1>
+            <span data-lang="en">Capture every thought on your wrist. Keep every word yours.</span>
+            <span data-lang="zh">抬腕随口记录，文字与原声完全留在你手里。</span>
+          </h1>
+        </div>
+      </div>
+
+      <p class="lead" data-lang="en">
+        WristRecorder pairs ultra-efficient Apple Watch and iPhone recording with private on-device transcription, optional on-device Apple Intelligence summaries, and open Markdown files stored directly in your personal iCloud Drive.
+      </p>
+      <p class="lead" data-lang="zh">
+        腕录将 Apple Watch 与 iPhone 省电分段录音、纯本机离线转写、可选 iOS 26 端侧 Apple Intelligence 纪要，以及存入你个人 iCloud 云盘的开放 Markdown 语音库融为一体。
+      </p>
+
+      <div class="badges">
+        <span class="badge green">
+          <span data-lang="en">Zero Developer Servers</span>
+          <span data-lang="zh">零自建服务器</span>
+        </span>
+        <span class="badge green">
+          <span data-lang="en">No Account Required</span>
+          <span data-lang="zh">零账号登录</span>
+        </span>
+        <span class="badge">
+          <span data-lang="en">9 Offline Languages</span>
+          <span data-lang="zh">9 语离线转写</span>
+        </span>
+        <span class="badge">
+          <span data-lang="en">On-Device Apple Intelligence</span>
+          <span data-lang="zh">纯端侧 Apple Intelligence</span>
+        </span>
+      </div>
+    </section>
+
+    <div class="grid">
+      <article class="card">
+        <h3>
+          <span data-lang="en">Built for All-Day Apple Watch Recording</span>
+          <span data-lang="zh">为全天佩戴打造的 Apple Watch 录音</span>
+        </h3>
+        <p class="muted" data-lang="en">
+          Start in one tap from your watch face complication. Silence-aware segmentation splits naturally at speech pauses, skips silent clips, and bookmarks key moments with haptics—while keeping battery draw minimal.
+        </p>
+        <p class="muted" data-lang="zh">
+          表盘复杂功能一键开录，支持静音气口智能切段、跳过纯静音段与防误触长按停止，随时一键打「重点标记」，兼顾清晰度与全天续航。
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>
+          <span data-lang="en">Private On-Device Transcription</span>
+          <span data-lang="zh">纯本机离线语音转写</span>
+        </h3>
+        <p class="muted" data-lang="en">
+          Audio transfers automatically to iPhone and transcribes locally across 9 languages (English, Mandarin, Cantonese, Japanese, Korean, Spanish, French, German) with custom vocabulary support—no cloud upload required.
+        </p>
+        <p class="muted" data-lang="zh">
+          手表录音自动同步至 iPhone 后在本机离线转写，支持英、中（简/繁/粤）、日、韩、西、法、德 9 种语言与自定义热词表，原始音频默认不离开你的设备。
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>
+          <span data-lang="en">On-Device Apple Intelligence (iOS 26+)</span>
+          <span data-lang="zh">纯端侧 Apple Intelligence（iOS 26+）</span>
+        </h3>
+        <p class="muted" data-lang="en">
+          Generate structured session takeaways, daily voice reviews with checklists, and ask questions across your recordings using Apple's on-device Foundation Models—zero API keys, zero third-party LLM servers.
+        </p>
+        <p class="muted" data-lang="zh">
+          在支持 Apple Intelligence 的设备上完全本机离线生成结构化纪要、每日回顾待办与历史录音问答，零 API Key、零第三方云端大模型调用。
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>
+          <span data-lang="en">Open Markdown Vault &amp; Easy Sharing</span>
+          <span data-lang="zh">开放 Markdown 语音库与一键打包分享</span>
+        </h3>
+        <p class="muted" data-lang="en">
+          Every transcript is saved as a plain Markdown file in your personal Files / iCloud Drive folder. Tap any sentence to jump straight to that second in the original audio, or merge and share clips to any app via the iOS Share Sheet.
+        </p>
+        <p class="muted" data-lang="zh">
+          每条转写都以标准 Markdown 保存在你的个人「文件 / iCloud 云盘」中，支持点句直跳原声秒数，也可多选合并原声与文字通过 iOS 系统分享给任意笔记或效率工具。
+        </p>
+      </article>
+    </div>
+
+    <section class="card">
+      <h2>
+        <span data-lang="en">Privacy by Architecture</span>
+        <span data-lang="zh">从架构出发的隐私保护</span>
+      </h2>
+      <p class="muted" data-lang="en">
+        WristRecorder includes no analytics SDKs, no ad networks, and no developer-operated backend. Optional context features—such as read-only Apple Health daily wellness context and single-snapshot city location tags—are off by default and processed strictly on your device.
+      </p>
+      <p class="muted" data-lang="zh">
+        腕录不含任何统计埋点 SDK、广告框架或开发者自建服务器。所有可选情境能力（如只读 Apple 健康日常作息参考、录制起点单次城市名标签）均默认关闭，仅在用户显式开启后于本机运行。
+      </p>
+      <p style="margin-top: 14px;">
+        <a href="./privacy/">
+          <span data-lang="en">Read the full Privacy Policy →</span>
+          <span data-lang="zh">查看完整隐私政策 →</span>
+        </a>
+        &nbsp;&nbsp;·&nbsp;&nbsp;
+        <a href="./support/">
+          <span data-lang="en">Get Support &amp; FAQ →</span>
+          <span data-lang="zh">查看帮助与常见问题 →</span>
+        </a>
+      </p>
+    </section>
+
+    <footer>
+      <div>© 2026 Qing Zhao · WristRecorder</div>
+      <div>
+        <a href="./privacy/">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="zh">隐私政策</span>
+        </a>
+        &nbsp;·&nbsp;
+        <a href="./support/">
+          <span data-lang="en">Support</span>
+          <span data-lang="zh">技术支持</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("langToggle");
+      var root = document.documentElement;
+      function applyLang(lang) {
+        var isZh = lang === "zh";
+        root.classList.toggle("lang-zh", isZh);
+        root.lang = isZh ? "zh-Hans" : "en";
+        btn.textContent = isZh ? "English" : "中文";
+      }
+      var params = new URLSearchParams(window.location.search);
+      if (params.get("lang") === "zh") applyLang("zh");
+      btn.addEventListener("click", function () {
+        applyLang(root.classList.contains("lang-zh") ? "en" : "zh");
+      });
+    })();
+  </script>
+</body>
+</html>
